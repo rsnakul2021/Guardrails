@@ -1,0 +1,34 @@
+{
+  "customers": [
+    {
+      "customer_id": "CUST-1001",
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "phone": "+1-555-0142",
+      "ssn_last4": "4482",
+      "credit_card_last4": "4242",
+      "address": "14 Maple Street, Austin, TX 78701",
+      "loyalty_tier": "gold"
+    },
+    {
+      "customer_id": "CUST-1002",
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com",
+      "phone": "+1-555-0198",
+      "ssn_last4": "7711",
+      "credit_card_last4": "1111",
+      "address": "88 Ocean Ave, Miami, FL 33101",
+      "loyalty_tier": "silver"
+    },
+    {
+      "customer_id": "CUST-1003",
+      "name": "Carol Lee",
+      "email": "carol.lee@example.com",
+      "phone": "+1-555-0177",
+      "ssn_last4": "9901",
+      "credit_card_last4": "9999",
+      "address": "3 Pine Road, Seattle, WA 98101",
+      "loyalty_tier": "bronze"
+    }
+  ]
+}

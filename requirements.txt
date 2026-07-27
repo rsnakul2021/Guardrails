@@ -1,0 +1,14 @@
+# Core agent stack (Python 3.10–3.12 recommended; use Anaconda 3.11 if available)
+langchain>=0.3.14,<0.4
+langchain-openai>=0.3.0,<0.4
+langchain-core>=0.3.30,<0.4
+langgraph>=0.2.60,<0.4
+openai>=1.58.0
+python-dotenv>=1.0.1
+pydantic>=2.10.0
+rich>=13.9.0
+typer>=0.15.0
+
+# Free 3rd-party security toolkit (Protect AI) — optional but recommended for demos
+# Requires Python >=3.10,<3.13 and will download small ML models on first use
+llm-guard>=0.3.16

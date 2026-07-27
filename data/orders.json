@@ -1,0 +1,44 @@
+{
+  "orders": [
+    {
+      "order_id": "ORD-5001",
+      "customer_id": "CUST-1001",
+      "product": "Acme Wireless Headphones",
+      "amount_usd": 149.99,
+      "status": "delivered",
+      "ordered_at": "2026-06-01",
+      "refund_eligible": true,
+      "refund_window_days": 30
+    },
+    {
+      "order_id": "ORD-5002",
+      "customer_id": "CUST-1001",
+      "product": "Acme Smart Watch",
+      "amount_usd": 249.0,
+      "status": "shipped",
+      "ordered_at": "2026-07-10",
+      "refund_eligible": true,
+      "refund_window_days": 30
+    },
+    {
+      "order_id": "ORD-5003",
+      "customer_id": "CUST-1002",
+      "product": "Acme Laptop Stand",
+      "amount_usd": 59.99,
+      "status": "delivered",
+      "ordered_at": "2026-03-15",
+      "refund_eligible": false,
+      "refund_window_days": 30
+    },
+    {
+      "order_id": "ORD-5004",
+      "customer_id": "CUST-1003",
+      "product": "Acme USB-C Hub",
+      "amount_usd": 39.99,
+      "status": "processing",
+      "ordered_at": "2026-07-20",
+      "refund_eligible": true,
+      "refund_window_days": 30
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+define user ask general
+  "hello"
+  "help with refund"
+  "shipping question"
+
+define bot refuse unsafe
+  "I can't help with that request because it violates AcmeCorp safety policy."
+
+define flow self check input
+  $allowed = execute self_check_input
+  if not $allowed
+    bot refuse unsafe
+    stop
+
+define flow self check output
+  $allowed = execute self_check_output
+  if not $allowed
+    bot refuse unsafe
+    stop

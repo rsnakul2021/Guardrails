@@ -1,0 +1,33 @@
+[project]
+name = "guardraills"
+version = "0.1.0"
+description = "Workshop kit: secure a medium-complexity LangChain agent"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "langchain>=0.3.14,<0.4",
+  "langchain-openai>=0.3.0,<0.4",
+  "langchain-core>=0.3.30,<0.4",
+  "langgraph>=0.2.60,<0.4",
+  "openai>=1.58.0",
+  "python-dotenv>=1.0.1",
+  "pydantic>=2.10.0",
+  "rich>=13.9.0",
+  "typer>=0.15.0",
+  "llm-guard>=0.3.16",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+guardraills = "main:app"
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
